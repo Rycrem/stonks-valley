@@ -13,11 +13,11 @@
     "@stonks/engine": "workspace:*",
     "@stonks/shared": "workspace:*",
     "nodemailer": "10.6.1",
-    "socket.io": "4.8.1",
-    "tsx": "4.19.2"
+    "socket.io": "4.8.4",
+    "tsx": "4.23.16"
   },
   "devDependencies": {
     "@types/node": "22.10.2",
-    "socket.io-client": "4.8.1"
+    "socket.io-client": "4.8.4"
   }
 }

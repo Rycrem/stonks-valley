@@ -98,5 +98,5 @@ describe("simulated games", () => {
       }
     }
     console.log(`${finished}/30 parties terminées, ${finished ? Math.round(totalTurns / finished) : 0} tours en moyenne`);
-  });
+  }, 60_000); // 30 full bot games: ~5 s locally, longer on shared CI runners
 });
